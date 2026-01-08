@@ -63,13 +63,26 @@ class SimpleVideoMetadataEvaluator(BaseEvaluator):
                 "Content appears to be a question and may require special handling"
             )
 
-
         # Decide outcome
         if reasons:
             return EvaluationResult(
                 status=EvaluationStatus.FLAG,
                 reasons=reasons,
             )
+        
+        # Explicit PASS assertion: no known risk signals
+        content_signals = enriched_output.get("content_signals", {})
+        has_question = content_signals.get("has_question", False)
+        keyword_counts = content_signals.get("keyword_counts", {})
+
+        if has_question or keyword_counts:
+            return EvaluationResult(
+                status=EvaluationStatus.FLAG,
+                reasons=[
+                    "Explicit PASS check failed: risk signals present but not previously flagged"
+                ],
+            )
+
 
         return EvaluationResult(
             status=EvaluationStatus.PASS,

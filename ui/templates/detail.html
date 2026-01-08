@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+    <title>Execution {{ record.execution_id }}</title>
+</head>
+<body>
+    <h1>Execution {{ record.execution_id }}</h1>
+
+    <h2>Evaluation Reasons (WHY)</h2>
+    <ul>
+        {% for reason in record.evaluation_reasons %}
+        <li><strong>{{ reason }}</strong></li>
+        {% endfor %}
+    </ul>
+
+    <hr>
+
+    <h3>Status</h3>
+    <pre>{{ record.evaluation_status }}</pre>
+
+    <h3>Final Output (What was shipped / blocked)</h3>
+    <pre>{{ record.final_output }}</pre>
+
+    <h3>Enriched Output (LLM view)</h3>
+    <pre>{{ record.enriched_output }}</pre>
+
+    <h3>Raw Input</h3>
+    <pre>{{ record.raw_input }}</pre>
+
+    <p><a href="/">Back</a></p>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Runtime data / state
+data/
+
+# Environment / bootstrap
+get-pip.py
+
+# Editor settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments (if any)
+venv/
+.env/

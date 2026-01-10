@@ -1,3 +1,5 @@
+#CURRENT_STATE.md
+
 ## Phase
 Phase 2 — Evaluation Semantics (ENTRY)
 

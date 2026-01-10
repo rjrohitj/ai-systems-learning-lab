@@ -29,7 +29,7 @@ def process_item(item: dict, domain: str, evaluator, domain_adapter, store):
     evaluation_result = evaluator.evaluate(item, enriched_output)
 
     # 4. Domain fallback / final output
-    final_output = domain_adapter.handle(
+    final_output = domain_adapter.handle_output(
         item=item,
         enriched_output=enriched_output,
         evaluation_result=evaluation_result
@@ -50,7 +50,7 @@ def process_item(item: dict, domain: str, evaluator, domain_adapter, store):
 
 # ---------- Batch orchestrator ----------
 def main():
-    DOMAIN = "product"  # or "video"
+    DOMAIN = "video"  # or "product"
 
     # Load input data (source-agnostic)
     input_path = DOMAIN_INPUT_PATHS[DOMAIN]

@@ -11,7 +11,7 @@ Evaluation Reasons:
 - Missing or invalid topics
 - Missing or invalid content_type
 
-Human Observation:
+My Observation:
 - Hesitation present
 - Next step unclear
 - Content felt readable but judgment reasons felt misaligned
@@ -30,8 +30,9 @@ Evaluation Reasons:
 - Missing or invalid topics
 - Missing or invalid content_type
 
-Human Observation:
+My Observation:
 - Initial runs (stress_002) caused hesitation
 - In this case, judgment felt correct and expected
 - Clarified that readable language without extractable signal is treated as noise
 - No confusion about next step
+

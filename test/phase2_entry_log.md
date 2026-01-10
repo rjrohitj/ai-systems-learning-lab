@@ -60,7 +60,8 @@ My Observation:
 Question:
 What did the system refuse to acknowledge, even though I expected it to—and why was that refusal defensible under Phase-1 rules?
 
-
+Answer:
+Phase-1 evaluation currently lacks a way to recognize self-describing content, which can cause it to FLAG inputs that are clear without inference.
 
 ## Phase 2 ENTRY — Synthesis
 

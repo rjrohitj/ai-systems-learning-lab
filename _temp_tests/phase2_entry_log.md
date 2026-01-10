@@ -49,9 +49,13 @@ Evaluation Reasons:
 - Missing or invalid topics
 - Missing or invalid content_type
 
-Human Observation:
+My Observation:
 - This input felt clean and obviously valid
 - FLAG was unexpected and reduced trust in evaluation
 - No clear next action after judgment
 - Demonstrates inability to recognize clear human-meaningful content
 
+## Checkpoint Reflection
+
+Question:
+What did the system refuse to acknowledge, even though I expected it to—and why was that refusal defensible under Phase-1 rules?
